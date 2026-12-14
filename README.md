@@ -20,6 +20,8 @@
 ### 3 Steps to Get Running:
 
 #### 1. Add Your Gemini API Key
+The [data loader](data/data_loader.py) uses the [datasets directory](datasets/) in this checkout. Use a local `.env` file for provider configuration and keep credentials out of commits.
+
 **File:** `.env`
 ```
 GEMINI_API_KEY=your_actual_key_here
@@ -72,7 +74,8 @@ python app.py
 
 1. **Navigate to project folder:**
    ```bash
-   cd "d:\c++ homework\python\ml projects\Gen_Ai Ps"
+   git clone https://github.com/umangvijay/Ai-Governance-Platform.git
+   cd Ai-Governance-Platform
    ```
 
 2. **Install dependencies:**
@@ -83,8 +86,6 @@ python app.py
 3. **Configure .env file:**
    ```
    GEMINI_API_KEY=your_key_here
-   DATASET_PATH=D:\DATASET
-   DATASET_NEW_PATH=D:\DATASET WITH NEW DATA Set
    ```
 
 ---
@@ -390,7 +391,7 @@ POST /api/download/datasets     - Download data.gov.in datasets
 
 ```
 GEMINI_API_KEY          - Required for RAG
-DATASET_PATH            - Optional, defaults to D:\DATASET
+Dataset directory       - datasets/ relative to the repository root
 DATASET_NEW_PATH        - Optional
 ```
 
